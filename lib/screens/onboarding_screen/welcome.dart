@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'welcome2.dart';
 
+// User theming to define styles
+// Use separate widgets
+
 class Welcome extends StatelessWidget {
   const Welcome({super.key});
 
@@ -110,20 +113,11 @@ class Welcome extends StatelessWidget {
                 Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: const [
-                    CircleAvatar(
-                      radius: 6,
-                      backgroundColor: Color(0xFF00623B),
-                    ),
+                    CircleAvatar(radius: 6, backgroundColor: Color(0xFF00623B)),
                     SizedBox(width: 10),
-                    CircleAvatar(
-                      radius: 6,
-                      backgroundColor: Colors.grey,
-                    ),
+                    CircleAvatar(radius: 6, backgroundColor: Colors.grey),
                     SizedBox(width: 10),
-                    CircleAvatar(
-                      radius: 6,
-                      backgroundColor: Colors.grey,
-                    ),
+                    CircleAvatar(radius: 6, backgroundColor: Colors.grey),
                   ],
                 ),
 

@@ -11,56 +11,55 @@ class BestSellerScreen extends StatelessWidget {
       backgroundColor: Colors.white,
 
       /// BOTTOM NAVIGATION (like Home page)
-      bottomNavigationBar: Container(
-        padding: const EdgeInsets.symmetric(vertical: 14),
-        decoration: BoxDecoration(
-          color: Colors.white,
-          borderRadius: BorderRadius.circular(30),
-          boxShadow: [
-            BoxShadow(
-              color: Colors.black.withOpacity(0.05),
-              blurRadius: 10,
-            ),
-          ],
-        ),
-        child: Row(
-          mainAxisAlignment: MainAxisAlignment.spaceAround,
-          children: [
-            // Home Icon -> Home page
-            GestureDetector(
-              onTap: () => Navigator.push(
-                context,
-                MaterialPageRoute(builder: (_) => const Home()),
-              ),
-              child: const Icon(Icons.home_outlined),
-            ),
-            // Wallet Icon (visual only)
-            const Icon(
-              Icons.account_balance_wallet,
-              color: Color(0xFF00623B),
-            ),
-            // Shopping Cart -> Best Seller
-            GestureDetector(
-              onTap: () => Navigator.push(
-                context,
-                MaterialPageRoute(builder: (_) => const BestSellerScreen()),
-              ),
-              child: const Icon(Icons.shopping_cart_outlined),
-            ),
-            // Order Icon -> Order page
-            GestureDetector(
-              onTap: () => Navigator.push(
-                context,
-                MaterialPageRoute(builder: (_) => const Order()),
-              ),
-              child: const Icon(Icons.confirmation_num_outlined),
-            ),
-            // Location Icon (visual only)
-            const Icon(Icons.location_on_outlined),
-          ],
-        ),
-      ),
-
+      // bottomNavigationBar: Container(
+      //   padding: const EdgeInsets.symmetric(vertical: 14),
+      //   decoration: BoxDecoration(
+      //     color: Colors.white,
+      //     borderRadius: BorderRadius.circular(30),
+      //     boxShadow: [
+      //       BoxShadow(
+      //         color: Colors.black.withOpacity(0.05),
+      //         blurRadius: 10,
+      //       ),
+      //     ],
+      //   ),
+      //   child: Row(
+      //     mainAxisAlignment: MainAxisAlignment.spaceAround,
+      //     children: [
+      //       // Home Icon -> Home page
+      //       GestureDetector(
+      //         onTap: () => Navigator.push(
+      //           context,
+      //           MaterialPageRoute(builder: (_) => const Home()),
+      //         ),
+      //         child: const Icon(Icons.home_outlined),
+      //       ),
+      //       // Wallet Icon (visual only)
+      //       const Icon(
+      //         Icons.account_balance_wallet,
+      //         color: Color(0xFF00623B),
+      //       ),
+      //       // Shopping Cart -> Best Seller
+      //       GestureDetector(
+      //         onTap: () => Navigator.push(
+      //           context,
+      //           MaterialPageRoute(builder: (_) => const BestSellerScreen()),
+      //         ),
+      //         child: const Icon(Icons.shopping_cart_outlined),
+      //       ),
+      //       // Order Icon -> Order page
+      //       GestureDetector(
+      //         onTap: () => Navigator.push(
+      //           context,
+      //           MaterialPageRoute(builder: (_) => const Order()),
+      //         ),
+      //         child: const Icon(Icons.confirmation_num_outlined),
+      //       ),
+      //       // Location Icon (visual only)
+      //       const Icon(Icons.location_on_outlined),
+      //     ],
+      //   ),
+      // ),
       body: SafeArea(
         child: Padding(
           padding: const EdgeInsets.symmetric(horizontal: 20),
@@ -76,10 +75,7 @@ class BestSellerScreen extends StatelessWidget {
                     onPressed: () => Navigator.pop(context),
                   ),
                   const Spacer(),
-                  Image.asset(
-                    'assets/images/icon.png',
-                    height: 40,
-                  ),
+                  Image.asset('assets/images/icon.png', height: 40),
                   const Spacer(flex: 2),
                 ],
               ),
@@ -87,10 +83,7 @@ class BestSellerScreen extends StatelessWidget {
               const SizedBox(height: 8),
               const Text(
                 'Best Seller',
-                style: TextStyle(
-                  fontSize: 24,
-                  fontWeight: FontWeight.bold,
-                ),
+                style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
               ),
 
               const SizedBox(height: 20),

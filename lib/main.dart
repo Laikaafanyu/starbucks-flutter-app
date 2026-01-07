@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:starbucks/screens/onboarding_screen/welcome_screen.dart';
 import 'screens/onboarding_screen/welcome.dart';
-
 
 void main() {
   runApp(const MyApp());
@@ -32,8 +32,7 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: const Welcome(),
-
+      home: const WelcomeScreen(),
     );
   }
 }
