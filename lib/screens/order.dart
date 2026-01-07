@@ -20,50 +20,49 @@ class _OrderState extends State<Order> {
       backgroundColor: Colors.white,
 
       /// BOTTOM NAVIGATION (like Home page)
-      bottomNavigationBar: Container(
-        padding: const EdgeInsets.symmetric(vertical: 14),
-        decoration: BoxDecoration(
-          color: Colors.white,
-          borderRadius: BorderRadius.circular(30),
-          boxShadow: [
-            BoxShadow(
-              color: Colors.black.withOpacity(0.05),
-              blurRadius: 10,
-            ),
-          ],
-        ),
-        child: Row(
-          mainAxisAlignment: MainAxisAlignment.spaceAround,
-          children: [
-            // Home Icon -> Home page
-            GestureDetector(
-              onTap: () => Navigator.push(
-                context,
-                MaterialPageRoute(builder: (_) => const Home()),
-              ),
-              child: const Icon(Icons.home_outlined),
-            ),
-            // Wallet Icon (visual only)
-            const Icon(
-              Icons.account_balance_wallet,
-              color: Color(0xFF00623B),
-            ),
-            // Shopping Cart -> Best Seller page
-            GestureDetector(
-              onTap: () => Navigator.push(
-                context,
-                MaterialPageRoute(builder: (_) => const BestSellerScreen()),
-              ),
-              child: const Icon(Icons.shopping_cart_outlined),
-            ),
-            // Order Icon (visual only)
-            const Icon(Icons.confirmation_num_outlined),
-            // Location Icon (visual only)
-            const Icon(Icons.location_on_outlined),
-          ],
-        ),
-      ),
-
+      // bottomNavigationBar: Container(
+      //   padding: const EdgeInsets.symmetric(vertical: 14),
+      //   decoration: BoxDecoration(
+      //     color: Colors.white,
+      //     borderRadius: BorderRadius.circular(30),
+      //     boxShadow: [
+      //       BoxShadow(
+      //         color: Colors.black.withOpacity(0.05),
+      //         blurRadius: 10,
+      //       ),
+      //     ],
+      //   ),
+      //   child: Row(
+      //     mainAxisAlignment: MainAxisAlignment.spaceAround,
+      //     children: [
+      //       // Home Icon -> Home page
+      //       GestureDetector(
+      //         onTap: () => Navigator.push(
+      //           context,
+      //           MaterialPageRoute(builder: (_) => const Home()),
+      //         ),
+      //         child: const Icon(Icons.home_outlined),
+      //       ),
+      //       // Wallet Icon (visual only)
+      //       const Icon(
+      //         Icons.account_balance_wallet,
+      //         color: Color(0xFF00623B),
+      //       ),
+      //       // Shopping Cart -> Best Seller page
+      //       GestureDetector(
+      //         onTap: () => Navigator.push(
+      //           context,
+      //           MaterialPageRoute(builder: (_) => const BestSellerScreen()),
+      //         ),
+      //         child: const Icon(Icons.shopping_cart_outlined),
+      //       ),
+      //       // Order Icon (visual only)
+      //       const Icon(Icons.confirmation_num_outlined),
+      //       // Location Icon (visual only)
+      //       const Icon(Icons.location_on_outlined),
+      //     ],
+      //   ),
+      // ),
       body: SafeArea(
         child: SingleChildScrollView(
           padding: const EdgeInsets.symmetric(horizontal: 24),
@@ -79,10 +78,7 @@ class _OrderState extends State<Order> {
                     onPressed: () => Navigator.pop(context),
                   ),
                   const Spacer(),
-                  Image.asset(
-                    'assets/images/icon.png',
-                    height: 36,
-                  ),
+                  Image.asset('assets/images/icon.png', height: 36),
                   const Spacer(flex: 2),
                 ],
               ),
@@ -90,10 +86,7 @@ class _OrderState extends State<Order> {
               const SizedBox(height: 12),
               const Text(
                 'Siren Order',
-                style: TextStyle(
-                  fontSize: 22,
-                  fontWeight: FontWeight.bold,
-                ),
+                style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
               ),
 
               const SizedBox(height: 24),
@@ -107,10 +100,7 @@ class _OrderState extends State<Order> {
                   color: Color(0xFF0F3D2E),
                 ),
                 child: Center(
-                  child: Image.asset(
-                    'assets/images/latte.png',
-                    height: 170,
-                  ),
+                  child: Image.asset('assets/images/latte.png', height: 170),
                 ),
               ),
 
@@ -119,10 +109,7 @@ class _OrderState extends State<Order> {
               /// Title
               const Text(
                 'Cinnamon Dolce Latte',
-                style: TextStyle(
-                  fontSize: 26,
-                  fontWeight: FontWeight.bold,
-                ),
+                style: TextStyle(fontSize: 26, fontWeight: FontWeight.bold),
                 textAlign: TextAlign.center,
               ),
 
@@ -131,8 +118,8 @@ class _OrderState extends State<Order> {
               /// Description
               const Text(
                 'We add freshly steamed milk and cinnamon dolce-flavored syrup '
-                    'to our classic espresso, topped with sweetened whipped cream '
-                    'and a cinnamon...',
+                'to our classic espresso, topped with sweetened whipped cream '
+                'and a cinnamon...',
                 textAlign: TextAlign.center,
                 style: TextStyle(color: Colors.grey),
               ),
@@ -328,5 +315,3 @@ class _OrderState extends State<Order> {
     );
   }
 }
-
-

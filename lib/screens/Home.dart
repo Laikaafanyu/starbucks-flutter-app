@@ -1,4 +1,4 @@
- import 'package:flutter/material.dart';
+import 'package:flutter/material.dart';
 import 'order.dart';
 import 'seller.dart';
 
@@ -64,8 +64,9 @@ class Home extends StatelessWidget {
                       children: [
                         const CircleAvatar(
                           radius: 24,
-                          backgroundImage:
-                          AssetImage('assets/images/profile.jpg'),
+                          backgroundImage: AssetImage(
+                            'assets/images/profile.jpg',
+                          ),
                         ),
                         Positioned(
                           right: 2,
@@ -129,10 +130,7 @@ class Home extends StatelessWidget {
                         decoration: BoxDecoration(
                           borderRadius: BorderRadius.circular(24),
                           gradient: const LinearGradient(
-                            colors: [
-                              Color(0xFF9AD29C),
-                              Color(0xFF6DBE78),
-                            ],
+                            colors: [Color(0xFF9AD29C), Color(0xFF6DBE78)],
                           ),
                           boxShadow: [
                             BoxShadow(
@@ -234,11 +232,7 @@ class Home extends StatelessWidget {
                     // CARD DOTS
                     Row(
                       mainAxisAlignment: MainAxisAlignment.center,
-                      children: const [
-                        _Dot(active: true),
-                        _Dot(),
-                        _Dot(),
-                      ],
+                      children: const [_Dot(active: true), _Dot(), _Dot()],
                     ),
                   ],
                 ),
@@ -260,13 +254,17 @@ class Home extends StatelessWidget {
                       Expanded(
                         child: Column(
                           children: [
-                            Text('My card balance (\$)',
-                                style: TextStyle(color: Colors.grey)),
+                            Text(
+                              'My card balance (\$)',
+                              style: TextStyle(color: Colors.grey),
+                            ),
                             SizedBox(height: 6),
                             Text(
                               '256.204',
                               style: TextStyle(
-                                  fontSize: 18, fontWeight: FontWeight.bold),
+                                fontSize: 18,
+                                fontWeight: FontWeight.bold,
+                              ),
                             ),
                           ],
                         ),
@@ -275,13 +273,17 @@ class Home extends StatelessWidget {
                       Expanded(
                         child: Column(
                           children: [
-                            Text('My reward points',
-                                style: TextStyle(color: Colors.grey)),
+                            Text(
+                              'My reward points',
+                              style: TextStyle(color: Colors.grey),
+                            ),
                             SizedBox(height: 6),
                             Text(
                               '35/100 ⭐',
                               style: TextStyle(
-                                  fontSize: 18, fontWeight: FontWeight.bold),
+                                fontSize: 18,
+                                fontWeight: FontWeight.bold,
+                              ),
                             ),
                           ],
                         ),
@@ -314,8 +316,10 @@ class Home extends StatelessWidget {
                   children: [
                     const Text(
                       'Select top-up value',
-                      style:
-                      TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+                      style: TextStyle(
+                        fontSize: 18,
+                        fontWeight: FontWeight.bold,
+                      ),
                     ),
                     const SizedBox(height: 14),
                     Row(
@@ -339,37 +343,37 @@ class Home extends StatelessWidget {
         ),
       ),
 
-      // BOTTOM NAVIGATION
-      bottomNavigationBar: Container(
-        padding: const EdgeInsets.symmetric(vertical: 14),
-        decoration: BoxDecoration(
-          color: Colors.white,
-          borderRadius: BorderRadius.circular(30),
-        ),
-        child: Row(
-          mainAxisAlignment: MainAxisAlignment.spaceAround,
-          children: [
-            const Icon(Icons.home_outlined),
-            const Icon(Icons.account_balance_wallet,
-                color: Color(0xFF00623B)),
-            GestureDetector(
-              onTap: () => Navigator.push(
-                context,
-                MaterialPageRoute(builder: (_) => const BestSellerScreen()),
-              ),
-              child: const Icon(Icons.shopping_cart_outlined),
-            ),
-            GestureDetector(
-              onTap: () => Navigator.push(
-                context,
-                MaterialPageRoute(builder: (_) => const Order()),
-              ),
-              child: const Icon(Icons.confirmation_num_outlined),
-            ),
-            const Icon(Icons.location_on_outlined),
-          ],
-        ),
-      ),
+      // // BOTTOM NAVIGATION
+      // bottomNavigationBar: Container(
+      //   padding: const EdgeInsets.symmetric(vertical: 14),
+      //   decoration: BoxDecoration(
+      //     color: Colors.white,
+      //     borderRadius: BorderRadius.circular(30),
+      //   ),
+      //   child: Row(
+      //     mainAxisAlignment: MainAxisAlignment.spaceAround,
+      //     children: [
+      //       const Icon(Icons.home_outlined),
+      //       const Icon(Icons.account_balance_wallet,
+      //           color: Color(0xFF00623B)),
+      //       GestureDetector(
+      //         onTap: () => Navigator.push(
+      //           context,
+      //           MaterialPageRoute(builder: (_) => const BestSellerScreen()),
+      //         ),
+      //         child: const Icon(Icons.shopping_cart_outlined),
+      //       ),
+      //       GestureDetector(
+      //         onTap: () => Navigator.push(
+      //           context,
+      //           MaterialPageRoute(builder: (_) => const Order()),
+      //         ),
+      //         child: const Icon(Icons.confirmation_num_outlined),
+      //       ),
+      //       const Icon(Icons.location_on_outlined),
+      //     ],
+      //   ),
+      // ),
     );
   }
 
@@ -470,4 +474,3 @@ class _AddBox extends StatelessWidget {
     );
   }
 }
-
